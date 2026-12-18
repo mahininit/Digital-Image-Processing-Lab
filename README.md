@@ -40,13 +40,13 @@ Submit your **GitHub repository link** here: https://github.com/mahininit/Digita
 
 ### Submission Checklist
 
-* [ ] All questions are solved.
-* [ ] Batch No. is included.
-* [ ] ID No. is included.
-* [ ] Name is included.
-* [ ] Assignment is uploaded to GitHub.
-* [ ] GitHub repository link is submitted.
-* [ ] Repository is publicly accessible.
+* [✔️] All questions are solved.
+* [✔️] Batch No. is included.
+* [✔️] ID No. is included.
+* [✔️] Name is included.
+* [✔️] Assignment is uploaded to GitHub.
+* [✔️] GitHub repository link is submitted.
+* [✔️] Repository is publicly accessible.
 
 ---
 
@@ -92,13 +92,13 @@ Submit your **GitHub repository link** here:
 
 ### Submission Checklist
 
-* [ ] All questions are solved.
-* [ ] Batch No. is included.
-* [ ] ID No. is included.
-* [ ] Name is included.
-* [ ] Assignment is uploaded to GitHub.
-* [ ] GitHub repository link is submitted.
-* [ ] Repository is publicly accessible.
+* [✔️] All questions are solved.
+* [✔️] Batch No. is included.
+* [✔️] ID No. is included.
+* [✔️] Name is included.
+* [✔️] Assignment is uploaded to GitHub.
+* [✔️] GitHub repository link is submitted.
+* [✔️] Repository is publicly accessible.
 
 ---
 
